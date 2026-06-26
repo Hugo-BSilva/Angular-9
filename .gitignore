@@ -1,1 +1,45 @@
+# Root ignore file for Angular-9 project
+
+# Node dependencies
 node_modules/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+lerna-debug.log*
+
+# Angular build / cache
+/.angular/cache
+/dist
+/out-tsc
+
+# Angular test / coverage
+/coverage
+**/coverage
+
+# Angular temp files
+/.sass-cache
+
+# IDE/editor folders
+.vscode/
+.idea/
+.project
+.classpath
+.settings/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Optional OS files
+desktop.ini
+
+# Backend specific
+backend/node_modules/
+
+# Frontend specific
+frontend/node_modules/
+frontend/.angular/cache
+frontend/dist
+frontend/out-tsc
+frontend/coverage
