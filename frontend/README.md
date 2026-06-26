@@ -1,27 +1,103 @@
 # Frontend
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 13.2.5.
+> Interface de gerenciamento de produtos construída com Angular e backend de API falsa com `json-server`.
 
-## Development server
+## 🚀 Sobre o projeto
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The app will automatically reload if you change any of the source files.
+Este projeto faz parte de uma aplicação Angular que consome um backend falso para gerenciar produtos. A pasta `frontend/` contém a aplicação Angular e a pasta `backend/` contém o servidor mock de API baseado em `json-server`.
 
-## Code scaffolding
+### Tecnologias principais
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+- Angular 13.2.7
+- Angular CLI 13.2.6
+- Angular Material 13.3.0
+- Angular CDK 13.3.0
+- RxJS 7.5.5
+- TypeScript 4.5.2
+- Zone.js ~0.11.4
+- json-server 0.17.0 (backend)
 
-## Build
+## 📦 Bibliotecas usadas
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+- `@angular/material` - componentes UI prontos para uso
+- `@angular/cdk` - toolkit de componentes do Angular Material
+- `angular-material` - biblioteca adicional para estilos e componentes compatíveis
+- `rxjs` - programação reativa para eventos e requisições
+- `json-server` - servidor REST falso para desenvolvimento local
 
-## Running unit tests
+## 🧩 Estrutura do projeto
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+- `src/app/components/product/` - CRUD de produtos
+- `src/app/views/` - telas da aplicação (home, product-crud)
+- `src/app/directives/` - diretivas personalizadas
+- `src/app/components/template/` - header, footer e navegação
+- `backend/db.json` - dados mock utilizados pelo `json-server`
 
-## Running end-to-end tests
+## 💻 Como executar localmente
 
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
+### 1. Pré-requisitos
 
-## Further help
+- Node.js instalado (recomenda-se Node 14 ou 16 para Angular 13)
+- npm disponível no terminal
 
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+### 2. Instalar dependências
+
+No terminal, primeiro instale as dependências do backend:
+
+```bash
+cd "c:\Users\Dragão\Documents\Projetos\Angular-9\backend"
+npm install
+```
+
+Depois instale as dependências do frontend:
+
+```bash
+cd "c:\Users\Dragão\Documents\Projetos\Angular-9\frontend"
+npm install
+```
+
+### 3. Executar o backend
+
+No terminal dentro de `backend/` execute:
+
+```bash
+npm start
+```
+
+Isso inicia o `json-server` e serve o arquivo `db.json` como uma API REST.
+
+**URL do backend:**
+
+- `http://localhost:3001`
+
+> Se o comando do `package.json` não funcionar, use:
+> `npx json-server --watch db.json --port 3001`
+
+### 4. Executar o frontend
+
+No terminal dentro de `frontend/` execute:
+
+```bash
+npm start
+```
+
+Se você não tiver o `ng` instalado globalmente, use:
+
+```bash
+npx ng serve
+```
+
+**URL do frontend:**
+
+- `http://localhost:4200`
+
+## 📌 Observações importantes
+
+- Abra dois terminais separados: um para o backend e outro para o frontend.
+- O frontend consome a API do backend em `localhost:3001`.
+- Qualquer alteração no código do Angular será recarregada automaticamente pelo `ng serve`.
+
+## 📚 Referências
+
+- [Angular CLI](https://angular.io/cli)
+- [json-server](https://github.com/typicode/json-server)
